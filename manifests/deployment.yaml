@@ -20,7 +20,7 @@ spec:
         backstage.io/kubernetes-id: devspaces-pipeline-examples-rhdh-3
     spec:
       containers:
-      - image: quay.io/rhn_support_rissingh/tas-pipeline-test:ff483b8e00549b3ab198db653e4c0b67a73aa2f0
+      - image: quay.io/rhn_support_rissingh/tas-pipeline-test:be74cba86cc4e2020ac0264d6e1656c814bcd4ac
         name: devspaces-pipeline-examples-rhdh-3
         ports:
         - containerPort: 8080
