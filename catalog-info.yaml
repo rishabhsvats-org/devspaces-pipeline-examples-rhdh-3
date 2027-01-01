@@ -10,7 +10,7 @@ metadata:
     backstage.io/kubernetes-namespace: pipeline-test
     backstage.io/kubernetes-label-selector: 'backstage-name=devspaces-pipeline-examples-rhdh-3'
     janus-idp.io/tekton : devspaces-pipeline-examples-rhdh-3
-    backstage.io/source-location: url:https://github.com/rishabhsvats-org/devspaces-pipeline-examples-rhdh-3
+    backstage.io/source-location: url:https://github.com/rishabhsvats-org/devspaces-pipeline-examples-rhdh-3/
     quay.io/repository-slug: rhn_support_rissingh/tas-pipeline-test
   tags:
     - golang
