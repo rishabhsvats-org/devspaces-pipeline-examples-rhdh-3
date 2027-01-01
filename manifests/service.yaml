@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    backstage-name: devspaces-pipeline-examples-rhdh-3
+    app.kubernetes.io/instance: devspaces-pipeline-examples-rhdh-3
+    app.kubernetes.io/name: devspaces-pipeline-examples-rhdh-3
+    backstage.io/kubernetes-id: devspaces-pipeline-examples-rhdh-3
+  name: devspaces-pipeline-examples-rhdh-3
+spec:
+  ports:
+  - port: 8080
+    protocol: TCP
+    targetPort: 8080
+    name: http
+  selector:
+    backstage-name: devspaces-pipeline-examples-rhdh-3
+  type: ClusterIP

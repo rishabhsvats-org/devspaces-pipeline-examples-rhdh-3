@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    backstage-name: devspaces-pipeline-examples-rhdh-3
+    app.kubernetes.io/instance: devspaces-pipeline-examples-rhdh-3
+    app.kubernetes.io/name: devspaces-pipeline-examples-rhdh-3
+    app.kubernetes.io/part-of: devspaces-pipeline-examples-rhdh-3
+    backstage.io/kubernetes-id: devspaces-pipeline-examples-rhdh-3
+  name: devspaces-pipeline-examples-rhdh-3
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      backstage-name: devspaces-pipeline-examples-rhdh-3
+  template:
+    metadata:
+      labels:
+        backstage-name: devspaces-pipeline-examples-rhdh-3
+        backstage.io/kubernetes-id: devspaces-pipeline-examples-rhdh-3
+    spec:
+      containers:
+      - image: quay.io/rhn_support_rissingh/tas-pipeline-test:latest
+        name: devspaces-pipeline-examples-rhdh-3
+        ports:
+        - containerPort: 8080
+          protocol: TCP
+        resources:
+          limits:
+            cpu: 500m
+            memory: 512Mi
+          requests:
+            cpu: 100m
+            memory: 128Mi
+        env:
+        - name: PORT
+          value: "8080"

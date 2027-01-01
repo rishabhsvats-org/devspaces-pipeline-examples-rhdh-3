@@ -1,0 +1,17 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  labels:
+    backstage-name: devspaces-pipeline-examples-rhdh-3
+    app.kubernetes.io/instance: devspaces-pipeline-examples-rhdh-3
+    app.kubernetes.io/name: devspaces-pipeline-examples-rhdh-3
+    backstage.io/kubernetes-id: devspaces-pipeline-examples-rhdh-3
+  name: devspaces-pipeline-examples-rhdh-3
+spec:
+  port:
+    targetPort: http
+  to:
+    kind: Service
+    name: devspaces-pipeline-examples-rhdh-3
+    weight: 100
+  wildcardPolicy: None
